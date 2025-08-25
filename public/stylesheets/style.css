@@ -1,0 +1,107 @@
+/* Dark Theme Profile Page */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0f172a; /* dark navy */
+  color: #e2e8f0; /* light gray */
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.profile-card {
+  background: #1e293b;
+  border-radius: 16px;
+  max-width: 800px;
+  width: 100%;
+  padding: 2rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8; /* cyan */
+  margin-bottom: 1rem;
+}
+
+.username {
+  font-size: 2rem;
+  margin: 0;
+  color: #f8fafc;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: #94a3b8;
+}
+
+.profile-body h2 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #38bdf8;
+}
+
+.profile-body p {
+  line-height: 1.6;
+}
+
+.skills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+}
+
+.skills li {
+  background: #334155;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.skills li:hover {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.contact a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-card {
+    padding: 1.5rem;
+  }
+  .username {
+    font-size: 1.5rem;
+  }
+  .skills {
+    justify-content: center;
+  }
+}
